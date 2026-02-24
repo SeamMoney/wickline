@@ -1,7 +1,7 @@
 {
-  "name": "@bklit/charts",
+  "name": "wickline",
   "version": "0.1.0",
-  "description": "High-performance candlestick and ticker charts in the bklit style — built on Visx + Motion",
+  "description": "Fast React candlestick chart library \u2014 canvas-based OHLC engine with visx/d3 internals",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -45,5 +45,21 @@
     "react-dom": "^19.0.0",
     "typescript": "^5.4.0",
     "vitest": "^4.0.18"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SeamMoney/wickline.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "candlestick",
+    "chart",
+    "ohlc",
+    "canvas",
+    "trading",
+    "visx",
+    "d3",
+    "real-time"
+  ]
 }
